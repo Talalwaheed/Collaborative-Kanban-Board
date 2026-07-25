@@ -100,7 +100,7 @@ Wait for the green **"VITE ready"** message.
 
 Open your browser at **http://localhost:5173/**.
 
-## ✨ Features
+##  Features
 
 - ✅ Drag-and-drop boards with instant, zero-lag UI updates
 - ✅ Infinitely nestable subtasks with full CRUD support
@@ -109,10 +109,10 @@ Open your browser at **http://localhost:5173/**.
 - ✅ Interactive task cards with inline editing
 - ✅ One-click workspace cleanup
 
-## 📄 License
+##  License
 
 Licensed under the MIT License — see the `LICENSE` file for details. Free to use, modify, and distribute with the original copyright and license notice included.
 
-## 👨‍💻 Author
+##  Author
 
 Muhammad Talal Bin Waheed
